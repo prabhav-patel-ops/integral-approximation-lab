@@ -1,6 +1,6 @@
 # Integral Approximation Lab
 
-> ## 🚀 [Open the live interactive calculator](https://prabhav-patel.github.io/integral-approximation-lab/)
+> ## 🚀 [Open the live interactive calculator](https://prabhav-patel-ops.github.io/integral-approximation-lab/)
 
 A small browser-based playground for comparing the midpoint, trapezoid, and Simpson numerical-integration rules.
 
